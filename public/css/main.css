@@ -1,0 +1,49 @@
+
+.contenedor-arbol {
+    max-width: 100%;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    background-color: #f8f9fa;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+
+.subarbol {
+    display: flex;
+    justify-content: center;
+    gap: 20px; /* Nuevo: espacio entre subárboles */
+}
+
+
+.nodo {
+    width: 50px; /* Tamaño ligeramente más grande */
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 15px;
+    font-weight: bold;
+    font-size: 1.2em; /* Texto más grande */
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15); /* Sombra para profundidad */
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.nodo:hover {
+    transform: scale(1.1); /* Efecto de crecimiento */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.nodo-operador {
+    background-color: #5d5dff; /* Azul más vibrante */
+    color: #fff;
+}
+
+
+.nodo-operando {
+    background-color: #4CAF50; /* Verde más sutil y clásico */
+    color: #fff;
+}
